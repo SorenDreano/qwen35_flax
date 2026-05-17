@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build/package artifacts
+build/
+dist/
+*.egg-info/
+
+# JAX/XLA caches and dumps
+.jax_cache/
+xla_dump/
+*.prof
+*.trace
+
+# Local model/cache outputs
+.cache/
+checkpoints/
+models/
+outputs/
+runs/
+
+# Logs and local scratch files
+*.log
+*.tmp
+*.bak
+core
+core.*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
